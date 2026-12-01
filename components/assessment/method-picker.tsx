@@ -43,20 +43,20 @@ const methods = [
 const examples = [
   {
     chips: ["Berdasarkan Materi Bab 1: Eksponen dan Logaritma", "Berdasarkan TP 1.1"],
-    stem: "Jika sebuah taman berbentuk lingkaran memiliki jari-jari 14 m, dan sebuah jalan setapak selebar 2 m dibangun mengelilingi bagian luar taman tersebut. Berapakah selisih luas jalan setapak dengan luas taman awal?",
-    options: ["176 m²", "210 m²", "154 m²", "198 m²"],
-    answer: 1,
+    stem: "Sebuah bakteri membelah diri menjadi 2 setiap 20 menit. Jika mula-mula terdapat 5 bakteri, berapakah banyak bakteri setelah 2 jam?",
+    options: ["60", "160", "320", "640"],
+    answer: 2,
   },
   {
     chips: ["Berdasarkan Materi Bab 1: Eksponen dan Logaritma", "Berdasarkan TP 1.1"],
-    stem: "Bentuk sederhana dari (2³ × 2⁵) ÷ 2⁴ adalah …",
-    options: ["2²", "2⁴", "2⁶", "2¹²"],
-    answer: 1,
+    stem: "Nilai x yang memenuhi persamaan 3ˣ⁺¹ = 81 adalah …",
+    options: ["3", "4", "9", "27"],
+    answer: 0,
   },
   {
     chips: ["Berdasarkan Materi Bab 1: Eksponen dan Logaritma", "Berdasarkan TP 1.2"],
-    stem: "Jika ²log 8 = a, maka nilai ²log 32 adalah …",
-    options: ["a + 1", "a + 2", "2a", "a²"],
+    stem: "Nilai sebuah investasi menjadi dua kali lipat setiap 3 tahun. Berapa tahun waktu yang dibutuhkan agar nilai investasi tersebut menjadi 16 kali lipat dari modal awal?",
+    options: ["4 tahun", "12 tahun", "16 tahun", "48 tahun"],
     answer: 1,
   },
 ];
